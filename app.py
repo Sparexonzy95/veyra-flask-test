@@ -1,0 +1,19 @@
+from flask import Flask, jsonify
+
+
+def create_app() -> Flask:
+    """Create the controlled Flask application."""
+    app = Flask(__name__)
+
+    @app.get("/")
+    def index():
+        return jsonify(message="Veyra controlled test repository"), 200
+
+    return app
+
+
+app = create_app()
+
+
+if __name__ == "__main__":
+    app.run(host="127.0.0.1", port=5000, debug=False)

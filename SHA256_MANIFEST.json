@@ -1,0 +1,12 @@
+{
+  ".github/workflows/veyra-verification.yml": "0e3d92ae5f60e5d3a7b517d43bc5a1a67ecad91de12e56374311225a838b4441",
+  ".gitignore": "5fbe98f141c9a85a6a984aa8e03ae37053b98a958bbafaffe03d5c82ad94fe8d",
+  "CREATE_GITHUB_REPO_AND_ISSUE.ps1": "f1049479fbc4cf6d1ab676d1f8a0cd7a0afef41fcabf8f18e9d372c2600efec6",
+  "NEXT-STEPS.md": "19e4c468ec4e4d8dc1704062f80f5ee67f0306c8b064887c4a6a7caf757326b2",
+  "README.md": "c9335ef69bb82031ebe4c26ac3a9bb1dfe2accf49c01528527396baa86aca5ff",
+  "VERIFY_BASELINE.ps1": "ea5f6ab036e83ac9d63f0da16ba4dac0a9bbb3eaac550096f4a1481f22dc2f43",
+  "app.py": "6b7a1a63ddd392bc129275aa4eac60140cd05ae4a6da6d97b82a916b57660f7c",
+  "docs/ISSUE_BODY.md": "8c9be34d4b33f8846feb82b86d695dbe253f94dfaf90f00db8630b04aa8d6122",
+  "requirements.txt": "02afc7aec73af421ff566fd0fa05c67e94d50b42a71571dcda894918b2950573",
+  "tests/test_app.py": "86332c3616258541009d36b8227dac2b5c7c572a7f7d2279719896f853738182"
+}

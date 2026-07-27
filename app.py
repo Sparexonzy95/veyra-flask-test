@@ -13,6 +13,10 @@ def create_app() -> Flask:
     def ready():
         return jsonify(status="ready"), 200
 
+    @app.get("/info")
+    def info():
+        return jsonify(service="veyra-flask-test", status="ok"), 200
+
     return app
 
 

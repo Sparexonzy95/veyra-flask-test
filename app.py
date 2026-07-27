@@ -9,6 +9,10 @@ def create_app() -> Flask:
     def index():
         return jsonify(message="Veyra controlled test repository"), 200
 
+    @app.get("/health")
+    def health():
+        return jsonify(status="ok"), 200
+
     return app
 
 

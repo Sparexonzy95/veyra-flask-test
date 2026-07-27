@@ -26,3 +26,13 @@ def test_ready_returns_ready_status(client):
 
     assert response.status_code == 200
     assert response.get_json() == {"status": "ready"}
+
+
+def test_info_returns_service_information(client):
+    response = client.get("/info")
+
+    assert response.status_code == 200
+    assert response.get_json() == {
+        "service": "veyra-flask-test",
+        "status": "ok",
+    }

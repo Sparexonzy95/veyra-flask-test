@@ -19,3 +19,10 @@ def test_index_returns_controlled_repository_message(client):
     assert response.get_json() == {
         "message": "Veyra controlled test repository"
     }
+
+
+def test_health_returns_ok_status(client):
+    response = client.get("/health")
+
+    assert response.status_code == 200
+    assert response.get_json() == {"status": "ok"}

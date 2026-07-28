@@ -36,3 +36,10 @@ def test_info_returns_service_information(client):
         "service": "veyra-flask-test",
         "status": "ok",
     }
+
+
+def test_ping_returns_pong_message(client):
+    response = client.get("/ping")
+
+    assert response.status_code == 200
+    assert response.get_json() == {"message": "pong"}

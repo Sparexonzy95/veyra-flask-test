@@ -17,6 +17,10 @@ def create_app() -> Flask:
     def info():
         return jsonify(service="veyra-flask-test", status="ok"), 200
 
+    @app.get("/ping")
+    def ping():
+        return jsonify(message="pong"), 200
+
     return app
 
 
